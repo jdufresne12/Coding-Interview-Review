@@ -1,0 +1,21 @@
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        seen = dict()
+
+        for i, num in enumerate(nums):
+            complement = target - num
+
+            if complement in seen:
+                return [seen[complement], i]
+            
+            seen[nums[i]] = i
+            
+        return []
+            
+if __name__ == "__main__":
+    sol = Solution()
+    nums = [2,7,11,15]
+    target = 9
+
+    print(sol.twoSum(nums, target))
+
