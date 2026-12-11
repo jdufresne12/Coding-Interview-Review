@@ -4,16 +4,12 @@ class Solution:
         count = 0
         curr_sum = 0
 
-        print(f"INIT SEEN: {seen}")
-
         for num in nums:
             curr_sum += num
 
             needed = curr_sum - goal
 
             count += seen.get(needed, 0)
-
-            print(seen)
 
             seen[curr_sum] = seen.get(curr_sum, 0) + 1
 
