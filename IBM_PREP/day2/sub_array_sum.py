@@ -14,22 +14,6 @@ class Solution:
             seen[curr_sum] = seen.get(curr_sum, 0) + 1
 
         return count
-    
-    # # ____________ BRUTE FORCE ____________
-
-    # def subarraySum(self, nums: list[int], k: int) -> int:
-    #     count = 0
-
-    #     for i in range(len(nums)):
-    #         curr_sum = nums[i]
-
-    #         if curr_sum == k: count += 1
-
-    #         for j in range(i + 1, len(nums), 1):
-    #             curr_sum += nums[j]
-    #             if curr_sum == k: count += 1
-        
-    #     return count
 
 if __name__ == "__main__":
     sol = Solution()
